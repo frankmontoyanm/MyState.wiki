@@ -27,3 +27,5 @@
 |24| A user should be able to follow any thread to stay updated | High | None |
 |25| A user should be able to sort content as by popularity, date, or controversial | High | None |
 |26| A user should be able to report any content they deem obscene from other users | High | None |
+|27| A user should be able to create an account | High | None |
+
