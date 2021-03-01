@@ -28,4 +28,5 @@
 |25| A user should be able to sort content as by popularity, date, or controversial | High | None |
 |26| A user should be able to report any content they deem obscene from other users | High | None |
 |27| A user should be able to create an account | High | None |
-
+|28| A user should be able to input information to register for an account  | Low | None |
+|29| A user should be able to have information verified to register for an account | Low | None |
