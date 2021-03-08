@@ -30,3 +30,4 @@
 |27| A user should be able to create an account | High | None |
 |28| A user should be able to input information to register for an account  | Low | None |
 |29| A user should be able to have information verified to register for an account | Low | None |
+|30| A user should be able to logout | Low | None |
