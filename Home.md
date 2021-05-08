@@ -5,9 +5,6 @@
 [Non-Functional Requirements Document]
 (https://github.com/frankmontoyanm/MyState/wiki/Non-Functional-Requirements-Document)
 
-[Use-Case Diagram]
-(https://github.com/frankmontoyanm/MyState/wiki/Use-Case-Diagram)
-
 [Improved Use-Case Diagram] (https://github.com/frankmontoyanm/MyState/wiki/Improved-Use-Case-Diagram)
 
 [Registration Sequence Diagram]
